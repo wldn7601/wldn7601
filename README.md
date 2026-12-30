@@ -36,7 +36,7 @@
 - **Cloud·Network:** AWS (VPC, EC2, RDS, S3, IAM), Nginx, Cloudflare
 - **Container·CI/CD:** Docker, Docker Compose, GitHub Actions, Jenkins
 - **Backend·Database:** Python, FastAPI, Flask, MySQL, PostgreSQL
-- **학습 중:** Kubernetes, Linux (RHEL 10)
+- **학습 중:** Linux (RHEL 10)
 
 ## 학력 및 교육
 
